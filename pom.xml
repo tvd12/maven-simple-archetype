@@ -44,14 +44,14 @@
 	</developers>
 
 	<scm>
-		<connection>scm:git:git@github.com:youngmonkeys/maven-simple-archetype.git</connection>
-		<developerConnection>scm:git:git@github.com:youngmonkeys/maven-simple-archetype.git</developerConnection>
-		<url>https://github.com/youngmonkeys/maven-simple-archetype</url>
+		<connection>scm:git:https://github.com/tvd12/maven-simple-archetype.git</connection>
+		<developerConnection>scm:git:git@github.com:tvd12/maven-simple-archetype.git</developerConnection>
+		<url>https://github.com/tvd12/maven-simple-archetype</url>
 	</scm>
 
 	<issueManagement>
 		<system>Github</system>
-		<url>https://github.com/youngmonkeys/maven-simple-archetype/issues</url>
+		<url>https://github.com/tvd12/maven-simple-archetype/issues</url>
 	</issueManagement>
 
 	<ciManagement>
